@@ -22,4 +22,5 @@ target/
 ### VS Code ###
 .vscode/
 
+### Application properties with secrets ###
 # src/main/resources/application-local.properties
