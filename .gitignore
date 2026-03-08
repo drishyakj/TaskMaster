@@ -1,0 +1,27 @@
+HELP.md
+.idea
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+*.iws
+*.iml
+*.ipr
+
+### VS Code ###
+.vscode/
+
+### Application properties with secrets ###
+# Uncomment this if you create a separate secrets file
+# src/main/resources/application-local.properties
