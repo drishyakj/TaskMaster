@@ -22,6 +22,4 @@ target/
 ### VS Code ###
 .vscode/
 
-### Application properties with secrets ###
-# Uncomment this if you create a separate secrets file
 # src/main/resources/application-local.properties
